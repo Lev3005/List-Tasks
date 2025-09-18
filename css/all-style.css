@@ -1,0 +1,183 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+body {
+    background-color: #F5F5F5;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    margin: 40px;
+    height: 100vh;
+    font-family: "Inter";
+    font-size: 16px;
+}
+
+.none {
+    display: none !important;
+}
+
+.task__title-change {
+    text-decoration: line-through;
+    color: #B3B3B3;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.header__title {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.section-input {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section-input__input {
+    padding: 12px 12px 12px 16px;
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+}
+
+.input-placeholder::placeholder {
+    color: #B3B3B3;
+}
+
+.section-input__button {
+    color: #F5F5F5;
+    background-color: #000000;
+    padding: 12px;    
+    border-radius: 8px;  
+    border: 1px solid #000000;
+}
+
+.section-input__button:hover {
+    color: #000000;
+    border: 1px solid #000000;
+    background-color: transparent;
+    transition: 0.2s;
+}
+
+.section-input__button:active {
+    scale: 1.05;
+}
+
+.section-search {
+    margin-top: 24px;
+}
+
+.section-search__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 12px 12px 16px;      
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+}
+
+.task__delete:hover {
+    scale: 1.1;
+    transition: 0.2s;
+}
+
+.section-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #000000;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 24px;
+}
+
+.section-info__text {
+    cursor: pointer;
+}
+
+.section-info__text-delete:hover {
+    color: #757575;
+    transition: 0.2s;
+}
+
+.section-tasklist {
+    display: grid;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.task__container {
+    border: 1px solid #D9D9D9;
+    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    border-radius: 8px;
+}
+
+.task__container-title-check {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+    
+.task__input {
+    appearance: none;
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    border: 1px solid #757575;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task__input:hover {
+    border: 1px solid #000000;
+}
+
+.task__input:not(:checked)::after {
+    opacity: 0;
+}
+
+.task__input:checked {
+    background-color: #000000;
+    border: #000000;
+}
+
+.task__input::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 16px;
+    height: 16px;
+    background: url(../img/checkbox-white.svg);
+}
+
+.task__title {
+    max-width: 300px;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+.section-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+    color: #757575;
+}

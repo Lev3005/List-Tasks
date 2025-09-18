@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/logo.svg" type="image/png">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/all-style.css">
+    <title>Список задач</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <span class="header__title">Список задач</span>
+        </header>
+        <section class="section-input">
+            <input type="text" class="section-input__input input-placeholder" placeholder="Название новой задачи">
+            <button class="section-input__button">Добавить</button>
+        </section>
+        <section class="section-search">
+            <div class="section-search__container">
+                <input type="text" class="section-search__container-input input-placeholder" placeholder="Поиск задач">
+                <img src="./img/search.svg" alt="" class="section-search__container-img">
+            </div>
+        </section>
+        <section class="section-info none">
+            <div class="section-info__text">Всего задач: <span class="section-info__text-count">0</span></div>
+            <span class="section-info__text section-info__text-delete">Удалить все</span>
+        </section>
+        <section class="section-tasklist">
+        </section>
+        <section class="section-text">
+            <span>Задач пока нет</span>
+        </section>
+        <section class="section-text-1 section-text none">
+            <span>Поиск не принес результатов</span>
+        </section>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
